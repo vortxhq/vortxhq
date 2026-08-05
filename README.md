@@ -1,12 +1,12 @@
-### Hi 👋 I'm Jerry — founder & engineer at Luminous Vortex
+### Hi 👋 I'm Jerry
 
 I build **Vortex**, a modular Django platform I designed and wrote end-to-end: a clean
-`apps → services → framework` monolith with its own utility layer, quality gates, and
-component system. It spans real production surface — payments, identity/IAM & OAuth2/OIDC,
-web automation, and **authorized security research** tooling.
+`apps → services → framework` monolith with its own utility layer, quality gates, and component
+system. It spans real production surface — payments, identity/IAM & OAuth2/OIDC, web automation,
+and **authorized security research** tooling.
 
-**What I care about:** good architecture first (speed is a *result* of clean design),
-generalizing anything used twice into a shared layer, and shipping with tests + gates green.
+**What I care about:** good architecture first (speed is a *result* of clean design), generalizing
+anything used twice into a shared layer, and shipping with tests + gates green.
 
 - 🧱 **Framework design** — a modular monolith with strict boundaries, a design-token UI system,
   and a declarative-spec style (add a feature = one spec, not a rewrite).
